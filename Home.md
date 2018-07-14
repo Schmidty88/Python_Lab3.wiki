@@ -1,5 +1,7 @@
 In this Lab 3 we were given previous code and assigned to change the data sets for them to explain the code and try to make the data set fit best with the graph. 
 
+![](https://github.com/Schmidty88/Python_Lab3/blob/master/Documentation/images/Dl_lab1.1_code.png)
+
 In the first assignment we used a BitCoin excel file found online as our new data. We then created a graph at the standard 1.0 learning rate and the best fit line was far off from what we expected. After changing the learning rate to 0.00000000001 we saw better graph. Below is the graph that we were given.
 
 ![](https://github.com/Schmidty88/Python_Lab3/blob/master/Documentation/images/lr0.00000000001.png)
@@ -17,6 +19,8 @@ So like with the learning rate we changed the number around a few time until we 
 ![](https://github.com/Schmidty88/Python_Lab3/blob/master/Documentation/images/prediction_3000.png)
 
 Going onto the second part of this lab it was to take the word2vec file from class and find a new word dataset to use. After doing that we would graph it and see how the words would be grouped together properly. Our first graph was very spaced out and the words did not belong where they should.
+
+![](https://github.com/Schmidty88/Python_Lab3/blob/master/Documentation/LAb3/code4.PNG)
 
 ![](https://github.com/Schmidty88/Python_Lab3/blob/master/Documentation/LAb3/1.png)
 
